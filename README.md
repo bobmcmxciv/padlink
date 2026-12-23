@@ -151,4 +151,4 @@ bash tools/latency-probe/run.sh <adb 序列号> <显示器 ID> 30
 
 ## 许可
 
-MIT
+[MITNC-1.0](LICENSE)（`MIT + NO CLAUDE`，`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）
